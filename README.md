@@ -8,7 +8,7 @@ a professional HTML report.
 - Python 3.13
 - socket — for network connections
 - argparse — for CLI interface
-- datetime & time — for timestamps and duration
+- date & time — for timestamps and duration
 
 ## ✨ Features
 - Scans a target IP or hostname for open ports
